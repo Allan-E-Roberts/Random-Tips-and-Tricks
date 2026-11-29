@@ -32,5 +32,14 @@ Uses: Niche, but varied
 Example: Put checklists or important notes from the week into a review table.  
     Remember, you can reference a specific section of a note by specifying the section after \# (ex: !\[\[Monday#TasksList\]\])
 
+# References
+
 Obsidian can handle many file types. You can create and insert static jpeg or png images into documents, but you can also insert gifs. Try out different files and formats and see what works best for you.  
 Use: Take my NAV menu and use animated gifs to spice it up some. Just don't make it so noisy that it's difficult to navigate.
+
+Reference files can be uploaded by dragging them into Obsidian (I highly recommend making a REF folder for documents).  
+    Reference files may be linked to, shown with reference previews, or clicked on manually.
+    Some reference files may maintain some functionality. This depends on the file type.
+        Video and Audio files can be played (including with reference previews).
+        PDF docs allow you to scroll between pages and zoom.
+        
